@@ -59,7 +59,7 @@ const onChange = (event) => {
 
 const enviarSubmit = (event) => {
   event.preventDefault();
-  // 1. Validar una propiedad string, no el objeto completo
+ 
   if (!actividad.nombre.trim()) return;
 
   if (editActividad !== null) {
@@ -80,13 +80,13 @@ const enviarSubmit = (event) => {
       .then(() => {
 
 
-    // 4. Esparcir las propiedades de 'actividad' (...actividad)
+    
     const listaActualizada = actividades.map((item) =>
       item._id === editActividad ? { ...item, ...actividad } : item
     );
     setActividades(listaActualizada);
     setEditActividad(null);
-    setActividad(estadoInicial); // 2. Resetear al objeto inicial
+    setActividad(estadoInicial);
     })
     .catch((error) => {
       console.error(error);
@@ -109,7 +109,7 @@ const enviarSubmit = (event) => {
         const nueva = { _id, ...actividad };
 
         setActividades([...actividades, nueva]);
-        setActividad(estadoInicial); // 2. Resetear al objeto inicial
+        setActividad(estadoInicial); 
       })
       .catch((error) => {
         console.error(error);
@@ -120,7 +120,7 @@ const enviarSubmit = (event) => {
 
 const iniciarEdit = (item) => {
   setEditActividad(item._id);
-  // 3. Cargar las propiedades del item directamente en el formulario
+  
   setActividad({
     nombre: item.nombre,
     categoria: item.categoria,
@@ -135,7 +135,7 @@ const iniciarEdit = (item) => {
 
 const cancelarEdit = () => {
   setEditActividad(null);
-  setActividad(estadoInicial); // 2. Resetear al objeto inicial
+  setActividad(estadoInicial); 
 };
 
 const eliminarActividad = (_id) => {
@@ -154,7 +154,7 @@ const eliminarActividad = (_id) => {
       // Filtra la lista para quitar el elemento eliminado
       setActividades((prev) => prev.filter((item) => item._id !== _id));
       
-      // Si justo se estaba editando esa actividad, limpia el formulario
+      
       if (editActividad === _id) {
         cancelarEdit();
       }
