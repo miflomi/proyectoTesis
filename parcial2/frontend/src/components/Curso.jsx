@@ -3,7 +3,7 @@ const Curso = ({id, imagen, nombre, categoria, profesor, dias, horario, costo, o
 
             <>
             <tr >
-            <td><img src={imagen} alt={nombre} width="30" /></td>
+            <td><img src={imagen || "./img/cursoNuevo.png"} alt={nombre} width="30" /></td>
             <td>{nombre}</td>
             <td>{categoria}</td>
             <td>{profesor}</td>

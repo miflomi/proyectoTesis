@@ -10,6 +10,10 @@ const esquema = new Schema({
         type: String,
         required: [true, "Falta el campo categoria"]
     },
+    espacio: {type: mongoose.Schema.Types.ObjectId,
+        ref: 'Actividad'
+    },
+
     profesor: String,
     dias: String,
     horario: String,

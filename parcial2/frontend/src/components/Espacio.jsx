@@ -3,7 +3,7 @@ const Espacio = ({id, imagen, nombre, cupo, dias, horario, recursos, onEdit, onD
 
             <>
             <tr >
-            <td><img src={imagen} alt={nombre} width="50" /></td>
+            <td><img src={imagen || "./img/cursoNuevo.png"} alt={nombre} width="50" /></td>
             <td>{nombre}</td>
             <td>{cupo}</td>
             <td>{dias}</td>
