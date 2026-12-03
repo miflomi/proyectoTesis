@@ -6,6 +6,7 @@ import { AuthContext  } from '../../context/AuthContext'
 import SubirImagen from '../../components/SubirImg.jsx'
 import { obtenerInscripciones, inscribirAlumno, desinscribirAlumno} from '../../components/Inscripcion'
 
+
 const CursosAdmin = () => {
 
       const endPoint = 'https://apiclub.onrender.com/api/actividades';
@@ -56,6 +57,25 @@ const onChange = (event) => {
   const { name, value } = event.target;
   setActividad((a) => ({ ...a, [name]: value }));
 };
+
+const InscribirCurso = (data) => {
+
+  const datos = {
+    actividad: data._id
+  }
+
+  console.log(datos);
+
+  inscribirAlumno(datos, token);
+}
+
+const DesinscribirCurso = (id) => {
+  console.log('des', id);
+
+  console.log(id);
+
+  desinscribirAlumno(id, token);
+}
 ////
 /* 
 const obtenerInscripciones = async () => {
@@ -274,7 +294,7 @@ const eliminarActividad = (_id) => {
         <tbody>
 
           {
-          actividades.map( item =>( <Curso key={item._id} imagen={item.imagen} nombre={item.nombre} categoria={item.categoria} profesor={item.profesor} dias={item.dias} horario={item.horario} costo={item.costo} onInscripcion={() => InscribirCurso(item)} onDelete={() => DesinscribirCurso(item._id)} />
+          actividades.map( item =>( <Curso key={item._id} imagen={item.imagen} nombre={item.nombre} categoria={item.categoria} profesor={item.profesor} dias={item.dias} horario={item.horario} costo={item.costo} onInscripcion={() => InscribirCurso(item)} onDesinscripcion={() => DesinscribirCurso(item._id)} />
                     ))}
           </tbody>
 

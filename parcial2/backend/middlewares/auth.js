@@ -10,12 +10,12 @@ const validarJWT = (request, response, next ) => {
         response.status(401).json({msg: 'Falta el token'});
     }
     const jwt = token.split(' ')[1];
-    console.log({jwt});
+    //console.log({jwt});
     jsonwebtoken.verify(jwt, SECRET_KEY, (error, decoded) => {
         if (error) {
             response.status(403).json({ msg: 'Token invalidooo'});
         }
-        console.log({decoded});
+       // console.log({decoded});
         request.userId = decoded.id;
     })
 

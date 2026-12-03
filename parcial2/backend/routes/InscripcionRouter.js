@@ -7,8 +7,8 @@ import {
 import { validarJWT } from '../middlewares/auth.js';
 const router = express.Router();
 
-router.get('/', crearInscripcion);
-router.get('/mis-inscripciones', validarJWT, misInscripciones);
-router.get('/:id', validarJWT, eliminarInscripcion);
+router.post('/', validarJWT, crearInscripcion);
+router.get('/', validarJWT, misInscripciones);
+router.delete('/:id', validarJWT, eliminarInscripcion);
 
 export default router;

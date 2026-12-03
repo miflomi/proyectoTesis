@@ -48,15 +48,7 @@ const Navig = () => {
         <li>
           <NavLink to='/'>Inicio</NavLink>
         </li>
-        <li>
-          <NavLink to='/actividades'>Actividades</NavLink>
-        </li>
-        <li>
-          <NavLink to='/espacios'>Espacios</NavLink>
-        </li>
-        <li>
-          <NavLink to='/cursos'>Cursos</NavLink>
-        </li>
+
         {
           !usuario ? (
             <>
@@ -68,7 +60,16 @@ const Navig = () => {
         </li>
         </>
         ) : <>
-        <button onClick={ () => handleLogout() } type="button" className="cerrar-sesion">Cerrar sesión</button>
+                <li>
+          <NavLink to='/actividades'>Actividades</NavLink>
+        </li>
+        <li>
+          <NavLink to='/espacios'>Espacios</NavLink>
+        </li>
+        <li>
+          <NavLink to='/cursos'>Cursos</NavLink>
+        </li>
+        <li onClick={ () => handleLogout() } type="button" className="cerrar-sesion">Cerrar sesión</li>
         </>
         }
       </ul>

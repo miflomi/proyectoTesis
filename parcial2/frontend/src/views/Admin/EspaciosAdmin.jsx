@@ -6,7 +6,8 @@ import { AuthContext  } from '../../context/AuthContext'
 import SubirImagen from '../../components/SubirImg.jsx'
 
 const EspaciosAdmin = () => {
-    const endPoint = 'https://apiclub.onrender.com/api/espacios';
+    // const endPoint = 'https://apiclub.onrender.com/api/espacios';
+    const endPoint = 'http://localhost:3000/api/espacios'
       const { token } = useContext( AuthContext );
 
       console.log(token)
@@ -70,7 +71,7 @@ const EspaciosAdmin = () => {
       })
       .then(() => {
         const listaActualizada = espacios.map((item) =>
-        item._id === editEspacio ? { ...item, ...espacios} : item );
+        item._id === editEspacio ? { ...item, ...espacio} : item );
           setEspacios (listaActualizada);
           setEditEspacio(null);
           setEspacio(estadoInicial);

@@ -17,7 +17,7 @@ const esquema = new Schema({
     costo: Number,
     imagen: {
     type: String,
-    default: './public/img/cursoNuevo.png' // Opcional: una imagen base si el usuario no sube nada
+    default: '/public/img/cursoNuevo.png' // Opcional: una imagen base si el usuario no sube nada
   }
 });
 

@@ -21,7 +21,6 @@ const esquema = new Schema({
         enum: ['admin', 'deportista', 'profesor'],
         default: 'deportista'
     },
-    tel: Number,
     created: {
         type: Date,
         default: Date.now
@@ -32,6 +31,6 @@ const esquema = new Schema({
     }
 );
 
-const Inscripcion = mongoose.model('Inscripcion', esquema);
+const Inscripcion = mongoose.model('inscripcion', esquema);
 
 export default Inscripcion;
