@@ -4,8 +4,8 @@ const Footer = ({descripcion}) => {
         <footer>
             <ul>
                 <li>Alumna: Mimi Flores</li>
-                <li>Aplicaciones Híbridas</li>
-                <li>Docente: Jonathan Cruz</li>     <li><p> {descripcion} | Comisión DWT4AP - {year}</p>
+                <li>Diseño y Desarrollo Web</li>
+                <li>Proyecto Final</li>     <li>
                 </li>             
             </ul>
 
