@@ -25,8 +25,8 @@ function SubirImagen() {
     // Preparar los datos en formato multipart/form-data
     const formData = new FormData();
     formData.append('imagen', archivo); // 'image' es la clave que esperará tu backend o servicio
-    // const endpoint = 'https://apiclub.onrender.com/api/actividades';
-    const endPoint = 'http://localhost:3000/api/actividades';
+     const endpoint = 'https://apiclub.onrender.com/api/actividades';
+    // const endPoint = 'http://localhost:3000/api/actividades';
     try {
       const respuesta = await fetch(endPoint, {
         method: 'POST',
