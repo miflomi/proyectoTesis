@@ -113,7 +113,7 @@ const config = {
 ///
 const iniciarEdit = (item) => {
   setEditEspacio(item._id);
-  // 3. Cargar las propiedades del item directamente en el formulario
+  
   setEspacio({
     nombre: item.nombre,
     cupo: item.cupo,
@@ -126,7 +126,7 @@ const iniciarEdit = (item) => {
 
 const cancelarEdit = () => {
   setEditEspacio(null);
-  setEspacio(estadoInicial); // 2. Resetear al objeto inicial
+  setEspacio(estadoInicial);
 };
 
 const eliminarEspacio = (_id) => {
@@ -142,10 +142,10 @@ const eliminarEspacio = (_id) => {
   fetch(`${endPoint}/${_id}`, config)
     .then((resp) => {
       if (!resp.ok) throw new Error('Error al eliminar');
-      // Filtra la lista para quitar el elemento eliminado
+     
       setEspacios((prev) => prev.filter((item) => item._id !== _id));
       
-      // Si justo se estaba editando esa actividad, limpia el formulario
+      
       if (editEspacio === _id) {
         cancelarEdit();
       }
