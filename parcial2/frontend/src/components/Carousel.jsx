@@ -6,7 +6,7 @@ function CarouselFirst() {
       <Carousel.Item>
         <img
           className="d-block w-100"
-          src="../public/img/centro1.jpg"
+          src="../public/img/centro1.png"
           alt="First slide"
         />
         <Carousel.Caption>
@@ -17,7 +17,7 @@ function CarouselFirst() {
       <Carousel.Item>
         <img
           className="d-block w-100"
-          src="../public/img/centro2.jpg"
+          src="../public/img/centro2.png"
           alt="Second slide"
         />
         <Carousel.Caption>
@@ -28,7 +28,7 @@ function CarouselFirst() {
       <Carousel.Item>
         <img
           className="d-block w-100"
-          src="../public/img/centro3.jpg"
+          src="../public/img/centro3.png"
           alt="Third slide"
         />
         <Carousel.Caption>

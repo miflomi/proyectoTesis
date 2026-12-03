@@ -47,7 +47,7 @@ const updeteActById = async ( request, response) => {
     const id = request.params.id;
     const body = request.body;
 
-    const act = await Actividad.findByIdAndUpdate(id, body);
+    const act = await Actividad.findByIdAndUpdate(id, body, {new: true});
     if( act){
         response.status(200).json( {data: act});
     } else {

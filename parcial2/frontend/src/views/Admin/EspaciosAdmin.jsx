@@ -69,8 +69,8 @@ const EspaciosAdmin = () => {
       return resp.json();
       })
       .then(() => {
-        const listaActualizada = espacio.map((item) =>
-        item._id === editEspacio ? { ...item, ...espacio} : item );
+        const listaActualizada = espacios.map((item) =>
+        item._id === editEspacio ? { ...item, ...espacios} : item );
           setEspacios (listaActualizada);
           setEditEspacio(null);
           setEspacio(estadoInicial);

@@ -47,7 +47,8 @@ const updeteEspById = async ( request, response) => {
     const id = request.params.id;
     const body = request.body;
 
-    const esp = await Espacio.findByIdAndUpdate(id, body);
+    const esp = await Espacio.findByIdAndUpdate(id, body, { new: true });
+    console.log({ esp });
     if( esp){
         response.status(200).json( {data: esp});
     } else {
