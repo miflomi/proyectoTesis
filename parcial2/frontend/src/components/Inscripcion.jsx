@@ -3,8 +3,8 @@ import { AuthContext  } from '../context/AuthContext'
 
 
 
-// const endPoint = 'https://apiclub.onrender.com/api/inscripciones';
-const endPoint = 'http://localhost:3000/api/inscripciones';
+ const endPoint = 'https://apiclub.onrender.com/api/inscripciones';
+// const endPoint = 'http://localhost:3000/api/inscripciones';
 
  //const { token } = useContext( AuthContext ); 
 
